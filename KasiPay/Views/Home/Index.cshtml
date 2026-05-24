@@ -1,0 +1,389 @@
+﻿<div class="hero-section p-5 shadow">
+
+    <div class="row align-items-center">
+
+        <!-- LEFT SIDE -->
+        <div class="col-md-6">
+
+            <h1 class="display-4 fw-bold">
+                Manage Your Kasi Business Smarter
+            </h1>
+
+            <p class="lead mt-4">
+                Inventory, sales, QR payments, analytics and smart commerce
+                tools for township businesses.
+            </p>
+
+            <button class="btn btn-primary-custom btn-lg mt-3"
+                    data-bs-toggle="modal"
+                    data-bs-target="#stepOneModal">
+
+                Get Started
+
+            </button>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="col-md-6 text-center">
+
+            <img src="https://c8.alamy.com/comp/EJ4C7E/spaza-shop-in-a-township-on-the-outskirts-of-cape-town-south-africa-EJ4C7E.jpg"
+                 class="img-fluid rounded shadow"
+                 width="500" />
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FEATURES -->
+
+<div class="row mt-5">
+
+    <!-- INVENTORY -->
+    <div class="col-md-4">
+
+        <div class="card shadow-sm p-4 text-center">
+
+            <i class="bi bi-box-seam display-4 text-primary"></i>
+
+            <h3 class="mt-3">Inventory</h3>
+
+            <p>
+                Track products and stock levels in real time.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SALES -->
+    <div class="col-md-4">
+
+        <div class="card shadow-sm p-4 text-center">
+
+            <i class="bi bi-cart-check display-4 text-primary"></i>
+
+            <h3 class="mt-3">Sales</h3>
+
+            <p>
+                Manage customer transactions easily.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ANALYTICS -->
+    <div class="col-md-4">
+
+        <div class="card shadow-sm p-4 text-center">
+
+            <i class="bi bi-graph-up-arrow display-4 text-primary"></i>
+
+            <h3 class="mt-3">Analytics</h3>
+
+            <p>
+                Understand your business growth with smart insights.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- STEP 1 MODAL -->
+
+<div class="modal fade"
+     id="stepOneModal"
+     tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Personal Information
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <form id="personalForm">
+
+                    <!-- FULL NAME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               required />
+
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Personal Email
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               required />
+
+                    </div>
+
+                    <!-- PHONE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Phone Number
+                        </label>
+
+                        <input type="tel"
+                               class="form-control"
+                               required />
+
+                    </div>
+
+                    <button type="button"
+                            class="btn btn-primary-custom w-100"
+                            id="nextButton">
+
+                        Continue
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- STEP 2 MODAL -->
+
+<div class="modal fade"
+     id="stepTwoModal"
+     tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Business Information
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <form id="businessForm">
+
+                    <!-- BUSINESS NAME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Business Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               id="businessName"
+                               placeholder="Enter business name"
+                               required />
+
+                    </div>
+
+                    <!-- ORGANISATIONAL EMAIL -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Organisational Email (.ac.za)
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               id="orgEmail"
+                               placeholder="name@organisation.ac.za"
+                               required />
+
+                    </div>
+
+                    <!-- BANK -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Bank
+                        </label>
+
+                        <select class="form-select"
+                                id="bankType"
+                                required>
+
+                            <option value="">
+                                -- Choose Bank --
+                            </option>
+
+                            <option value="Capitec">
+                                Capitec
+                            </option>
+
+                            <option value="FNB">
+                                FNB
+                            </option>
+
+                            <option value="ABSA">
+                                ABSA
+                            </option>
+
+                            <option value="Nedbank">
+                                Nedbank
+                            </option>
+
+                            <option value="Standard Bank">
+                                Standard Bank
+                            </option>
+
+                            <option value="TymeBank">
+                                TymeBank
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-primary-custom w-100">
+
+                        Submit
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+
+    <script>
+
+        // CONTINUE BUTTON
+
+        document.getElementById("nextButton")
+            .addEventListener("click", function () {
+
+                let form =
+                    document.getElementById("personalForm");
+
+                // CHECK IF FORM IS VALID
+
+                if (form.checkValidity()) {
+
+                    // CLOSE FIRST MODAL
+
+                    let stepOne =
+                        bootstrap.Modal.getInstance(
+                            document.getElementById("stepOneModal"));
+
+                    stepOne.hide();
+
+                    // OPEN SECOND MODAL
+
+                    let stepTwo =
+                        new bootstrap.Modal(
+                            document.getElementById("stepTwoModal"));
+
+                    stepTwo.show();
+
+                }
+                else {
+
+                    form.reportValidity();
+
+                }
+
+            });
+
+                // SECOND FORM
+
+        document.getElementById("businessForm")
+            .addEventListener("submit", function (e) {
+
+                e.preventDefault();
+
+                let businessName =
+                    document.getElementById("businessName").value;
+
+                let orgEmail =
+                    document.getElementById("orgEmail").value;
+
+                let bankType =
+                    document.getElementById("bankType").value;
+
+                // CHECK .ac.za EMAIL
+
+                if (!orgEmail.endsWith(".ac.za")) {
+
+                    alert("Please use a valid .ac.za email.");
+
+                    return;
+
+                }
+
+                if (businessName && bankType) {
+
+                    alert(
+                        "Registration successful!\n\n" +
+                        "Business: " + businessName +
+                        "\nEmail: " + orgEmail +
+                        "\nBank: " + bankType
+                    );
+
+                    let modal =
+                        bootstrap.Modal.getInstance(
+                            document.getElementById("stepTwoModal"));
+
+                    modal.hide();
+
+                }
+                else {
+
+                    alert("Please complete all fields.");
+
+                }
+
+            });
+
+    </script>
+
+}
